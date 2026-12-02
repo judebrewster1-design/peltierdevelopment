@@ -26,7 +26,7 @@
  *   - "https://yourusername.github.io"              (repo named yourusername.github.io)
  *   - "https://yourusername.github.io/your-repo-name" (any other repo name)
  */
-const GITHUB_PAGES_ORIGIN = "https://REPLACE-WITH-YOUR-USERNAME.github.io/REPLACE-WITH-YOUR-REPO-NAME";
+const GITHUB_PAGES_ORIGIN = "https://github.com/judebrewster1-design/peltierdevelopment";
 
 export default {
   async fetch(request) {
