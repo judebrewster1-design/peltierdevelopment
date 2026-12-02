@@ -18,7 +18,7 @@ const API_BASE = (function () {
   // Cloudflare Tunnel address you get from `cloudflared tunnel run` or a
   // named tunnel's hostname, such as "https://api.yourdomain.com".
   if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
-    return "http://localhost:5000";
+    return "https://musician-risks-oil-tax.trycloudflare.com";
   }
   return "https://musician-risks-oil-tax.trycloudflare.com";
 })();
