@@ -20,7 +20,7 @@ const API_BASE = (function () {
   if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
     return "http://localhost:5000";
   }
-  return "https://REPLACE-WITH-YOUR-CLOUDFLARE-TUNNEL-URL";
+  return "https://musician-risks-oil-tax.trycloudflare.com";
 })();
 
 // Your real domain - must match ROOT_DOMAIN in the backend's .env. Used here
